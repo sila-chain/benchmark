@@ -1,0 +1,1 @@
+{"version":3,"file":"extendedTable.d.ts","sourceRoot":"","sources":["../../../src/utils/extendedTable.ts"],"names":[],"mappings":"AAAA,OAAO,SAAS,EAAE,EAAC,uBAAuB,EAAoB,MAAM,YAAY,CAAC;AACjF,YAAY,EAAC,SAAS,EAAE,WAAW,EAAC,MAAM,YAAY,CAAC;AAEvD,qBAAa,aAAc,SAAQ,SAAS;gBAC9B,OAAO,CAAC,EAAE,uBAAuB;IAI7C;;OAEG;IACH,MAAM,IAAI,MAAM;CAqCjB"}
