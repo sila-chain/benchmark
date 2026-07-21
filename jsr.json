@@ -1,0 +1,19 @@
+{
+  "$schema": "https://jsr.io/schema/config-file.v1.json",
+  "name": "@sila-chain/benchmark",
+  "version": "2.0.2",
+  "exports": {
+    ".": "./src/index.ts",
+    "./cli": "./src/cli/cli.ts"
+  },
+  "publish": {
+    "include": [
+      "src",
+      "package.json",
+      ".npmrc",
+      "README.md",
+      "LICENSE",
+      "CHANGELOG.md"
+    ]
+  }
+}
